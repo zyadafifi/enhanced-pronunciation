@@ -1,0 +1,314 @@
+{
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "quizId": "131",
+      "sentences": [
+        {
+          "english": "Welcome to the course!",
+          "arabic": "مرحبا بك في الدورة!",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "english": "Let's get started.",
+          "arabic": "هيا لنبدأ.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "english": "This is the first lesson.",
+          "arabic": "هذا هو الدرس الأول.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "english": "We will learn together.",
+          "arabic": "سنتعلم معا.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "english": "Practice makes perfect.",
+          "arabic": "التدريب يحقق الكمال.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "quizId": "138",
+      "sentences": [
+        {
+          "english": "What is your name?",
+          "arabic": "ما اسمك؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        },
+        {
+          "english": "How are you?",
+          "arabic": "كيف حالك؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        },
+        {
+          "english": "I am learning English.",
+          "arabic": "أنا أتعلم الإنجليزية.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+        },
+        {
+          "english": "This is my book.",
+          "arabic": "هذا كتابي.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4"
+        },
+        {
+          "english": "I love my cat.",
+          "arabic": "أحب قطتي.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 3,
+      "quizId": "133",
+      "sentences": [
+        {
+          "english": "Can you help me with this?",
+          "arabic": "هل يمكنك مساعدتي في هذا؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4"
+        },
+        {
+          "english": "I need to improve my pronunciation.",
+          "arabic": "أحتاج إلى تحسين نطقي.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4"
+        },
+        {
+          "english": "Let's practice together.",
+          "arabic": "دعونا نتدرب معا.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4"
+        },
+        {
+          "english": "What do you do for a living?",
+          "arabic": "ماذا تعمل في الحياة؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "english": "Where are you from?",
+          "arabic": "من أين أنت؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 4,
+      "quizId": "139",
+      "sentences": [
+        {
+          "english": "Grammar is the foundation of language.",
+          "arabic": "القواعد هي أساس اللغة.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "english": "Nouns, verbs, and adjectives are essential.",
+          "arabic": "الأسماء والأفعال والصفات ضرورية.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "english": "Practice makes perfect.",
+          "arabic": "التدريب يحقق الكمال.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        },
+        {
+          "english": "She is reading a book.",
+          "arabic": "هي تقرأ كتابا.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        },
+        {
+          "english": "They are playing football.",
+          "arabic": "هم يلعبون كرة القدم.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 5,
+      "quizId": "141",
+      "sentences": [
+        {
+          "english": "What are your hobbies?",
+          "arabic": "ما هي هواياتك؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+        },
+        {
+          "english": "I enjoy reading books.",
+          "arabic": "أستمتع بقراءة الكتب.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4"
+        },
+        {
+          "english": "Do you like playing sports?",
+          "arabic": "هل تحب ممارسة الرياضة؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+        },
+        {
+          "english": "My favorite hobby is painting.",
+          "arabic": "هوايتي المفضلة هي الرسم.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4"
+        },
+        {
+          "english": "How do you spend your free time?",
+          "arabic": "كيف تقضي وقت فراغك؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 6,
+      "quizId": "145",
+      "sentences": [
+        {
+          "english": "How much does this cost?",
+          "arabic": "كم يكلف هذا؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4"
+        },
+        {
+          "english": "I would like to order a coffee.",
+          "arabic": "أود أن أطلب قهوة.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "english": "Do you have this in a different size?",
+          "arabic": "هل لديك هذا بحجم مختلف؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "english": "The food here is delicious.",
+          "arabic": "الطعام هنا لذيذ.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "english": "Can I have the bill, please?",
+          "arabic": "هل يمكنني الحصول على الفاتورة من فضلك؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 7,
+      "quizId": "147",
+      "sentences": [
+        {
+          "english": "Where is the nearest bus stop?",
+          "arabic": "أين أقرب محطة حافلات؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        },
+        {
+          "english": "How do I get to the airport?",
+          "arabic": "كيف أصل إلى المطار؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        },
+        {
+          "english": "I would like to book a hotel room.",
+          "arabic": "أود أن أحجز غرفة فندق.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        },
+        {
+          "english": "Is this seat taken?",
+          "arabic": "هل هذا المقعد مشغول؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+        },
+        {
+          "english": "What time does the train leave?",
+          "arabic": "متى يغادر القطار؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 8,
+      "quizId": "149",
+      "sentences": [
+        {
+          "english": "I don't feel well.",
+          "arabic": "لا أشعر بحالة جيدة.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+        },
+        {
+          "english": "You should see a doctor.",
+          "arabic": "يجب أن تذهب إلى طبيب.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4"
+        },
+        {
+          "english": "How often do you exercise?",
+          "arabic": "كم مرة تمارس الرياضة؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4"
+        },
+        {
+          "english": "I have a headache.",
+          "arabic": "عندي صداع.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4"
+        },
+        {
+          "english": "Drink plenty of water.",
+          "arabic": "اشرب الكثير من الماء.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 9,
+      "quizId": "153",
+      "sentences": [
+        {
+          "english": "What do you do for work?",
+          "arabic": "ماذا تعمل؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+        },
+        {
+          "english": "I am a teacher.",
+          "arabic": "أنا مدرس.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "english": "Do you enjoy your job?",
+          "arabic": "هل تستمتع بعملك؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "english": "I have a meeting at 10 AM.",
+          "arabic": "لدي اجتماع في الساعة 10 صباحا.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        },
+        {
+          "english": "Let's discuss this in the office.",
+          "arabic": "دعونا نناقش هذا في المكتب.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        }
+      ]
+    },
+    {
+      "lessonNumber": 10,
+      "quizId": "158",
+      "sentences": [
+        {
+          "english": "What are your plans for the weekend?",
+          "arabic": "ما هي خططك لعطلة نهاية الأسبوع؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        },
+        {
+          "english": "I am going to visit my family.",
+          "arabic": "سأذهب لزيارة عائلتي.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+        },
+        {
+          "english": "Do you want to travel abroad?",
+          "arabic": "هل تريد السفر إلى الخارج؟",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4"
+        },
+        {
+          "english": "I hope to learn a new language.",
+          "arabic": "أتمنى أن أتعلم لغة جديدة.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+        },
+        {
+          "english": "Let's make a plan for next month.",
+          "arabic": "دعونا نضع خطة للشهر القادم.",
+          "videoSrc": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4"
+        }
+      ]
+    }
+  ]
+}

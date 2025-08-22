@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pronunciation Master</title>
+    <!-- Google Fonts Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Nunito:wght@400;600;700&family=Poppins:wght@400;500;600&family=Amiri:wght@400;700&family=Cairo:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <div class="header-container">
+      <div class="header-content">
+        <div class="app-title">
+          <div class="app-icon">
+            <i class="fas fa-microphone"></i>
+          </div>
+          <h1>Pronunciation Master</h1>
+        </div>
+        <div class="lesson-progress-btn">
+          <button class="btn btn-secondary">LESSON PROGRESS</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="main-container">
+      <div class="content-wrapper">
+        
+        <!-- Learning Progress Section -->
+        <div class="learning-progress-section">
+          <div class="progress-header">
+            <div class="progress-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <span class="progress-label">Learning Progress</span>
+          </div>
+          
+          <!-- Progress Bar -->
+          <div class="progress-bar-container">
+            <div class="progress-bar-track">
+              <div class="progress-bar-fill" id="progressBarFill">
+                <span class="progress-percentage">0%</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="sentence-counter">
+            <span class="current-sentence">1</span>
+            <span class="counter-separator">of</span>
+            <span class="total-sentences">5</span>
+            <span class="counter-label">sentences</span>
+          </div>
+        </div>
+
+        <!-- Watch & Learn Section -->
+        <div class="watch-learn-section">
+          <div class="section-header">
+            <div class="section-icon">
+              <i class="fas fa-play-circle"></i>
+            </div>
+            <h3>Watch & Learn</h3>
+          </div>
+
+          <!-- Video Container -->
+          <div class="video-container">
+            <video class="lesson-video" controls id="lessonVideo">
+              <source src="" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <!-- Video Controls -->
+          <div class="video-controls">
+            <button class="btn btn-outline-primary" id="playVideoBtn">
+              <i class="fas fa-play"></i> Watch Video
+            </button>
+            <button class="btn btn-outline-secondary" id="replayVideoBtn">
+              <i class="fas fa-redo"></i> Replay
+            </button>
+          </div>
+        </div>
+
+        <!-- Practice Section -->
+        <div class="practice-section">
+          <!-- Arabic Text Container -->
+          <div dir="rtl" class="arabic-instruction">
+            <p>مرحبا! كيف حالك؟ اضغط على الميكروفون واقرأ الجملة التالية:</p>
+          </div>
+
+          <!-- English Sentence Container -->
+          <div class="sentence-container" id="sentence">
+            <p class="sentence-text">Welcome to the course!</p>
+          </div>
+
+          <!-- Arabic Translation -->
+          <div class="translation-container" id="translationDiv">
+            <p class="translation-text">Ù…Ø±Ø­Ø¨Ø§ Ø¨Ùƒ ÙÙŠ Ø§Ù„Ø¯ÙˆØ±Ø©!</p>
+          </div>
+
+          <!-- Control Icons -->
+          <div class="control-icons">
+            <!-- Listen Button -->
+            <button class="control-btn listen-btn" id="listenButton" title="Listen to example">
+              <i class="fas fa-volume-up"></i>
+            </button>
+
+            <!-- Microphone Button -->
+            <button class="mic-button" id="micButton" title="Start recording">
+              <i class="fas fa-microphone"></i>
+            </button>
+
+            <!-- Play Recording Button -->
+            <button class="control-btn play-btn" id="bookmarkIcon" title="Play recorded audio">
+              <i class="fas fa-headphones"></i>
+            </button>
+          </div>
+<!-- Add this inside the practice-section div, after the control-icons -->
+<div class="recording-ui-container">
+  <div class="recording-controls">
+    <button class="recording-action-btn delete-btn" id="deleteRecButton">
+      <i class="fas fa-times"></i>
+    </button>
+    
+    <div class="recording-visual">
+      <div class="recording-waveform">
+        <!-- Waveform bars will be generated here -->
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+        <div class="waveform-bar"></div>
+      </div>
+      <div class="recording-timer" id="recordingTimer">0:01</div>
+    </div>
+    
+    <button class="recording-action-btn send-btn" id="stopRecButton">
+      <i class="fas fa-paper-plane"></i>
+    </button>
+  </div>
+</div>
+          <!-- Recording Indicator -->
+          <div id="recordingIndicator" class="recording-indicator">
+            <i class="fas fa-circle recording-dot"></i>
+            <span>Recording...</span>
+          </div>
+
+          <!-- Enhanced Waveform Container -->
+          <div id="waveformContainer" class="waveform-container">
+            <div class="waveform-controls">
+              <!-- Delete Button -->
+              <button id="deleteRecButton" class="waveform-btn delete-btn" title="Cancel Recording">
+                <i class="fas fa-trash"></i>
+              </button>
+              
+              <!-- Waveform Canvas Wrapper -->
+              <div class="waveform-canvas-wrapper">
+                <canvas id="waveformCanvas" class="waveform-canvas"></canvas>
+              </div>
+              
+              <!-- Send Button -->
+              <button id="stopRecButton" class="waveform-btn send-btn" title="Send Recording">
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </div>
+            
+            <!-- Recording Timer -->
+            <div id="recordingTimer" class="recording-timer">0:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Enhanced Results Dialog -->
+    <div class="dialog-container" id="resultsDialog">
+      <div class="dialog-backdrop"></div>
+      <div class="dialog-content">
+        <!-- Close Button -->
+        <button class="close-btn" title="Close dialog">
+          <i class="fas fa-times"></i>
+        </button>
+        
+        <!-- Dialog Header -->
+        <div class="dialog-header">
+          <div class="dialog-icon">
+            <i class="fas fa-microphone"></i>
+          </div>
+          <h4>Your Pronunciation Review</h4>
+          
+          <!-- Enhanced Pronunciation Score Circle -->
+          <div class="score-circle-container">
+            <div class="score-circle" id="scoreCircle">
+              <div class="score-circle-inner">
+                <span class="score-percentage" id="scorePercentage">0%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results Content -->
+        <div class="results-content">
+          <div id="recognizedText" class="recognized-text">
+            <p>Please try again with another response.</p>
+          </div>
+          <div id="missingWordDiv" class="missing-words"></div>
+        </div>
+
+        <!-- Dialog Controls -->
+        <div class="dialog-controls">
+          <!-- Listen Button in Dialog -->
+          <button class="control-btn listen-btn" id="listen2Button" title="Listen to example">
+            <i class="fas fa-volume-up"></i>
+          </button>
+          
+          <!-- Action Buttons -->
+          <div class="dialog-buttons">
+            <button id="retryButton" class="btn btn-secondary">
+              <i class="fas fa-redo"></i> Retry
+            </button>
+            <button id="nextButton" class="btn btn-primary">
+              Continue
+            </button>
+          </div>
+          
+          <!-- Play Recording Button in Dialog -->
+          <button class="control-btn play-btn" id="bookmark-icon2" title="Play recorded audio">
+            <i class="fas fa-headphones"></i>
+          </button>
+        </div>
+
+        <!-- Hidden Pronunciation Score (for compatibility) -->
+        <div id="pronunciationScore" class="pronunciation-score" style="display: none;">0%</div>
+      </div>
+    </div>
+
+    <!-- Enhanced Congratulation Modal -->
+    <div class="modal fade" id="congratulationModal" tabindex="-1" aria-labelledby="congratulationModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center">
+            <!-- Celebration Image -->
+            <img 
+              src="https://media.giphy.com/media/26u4lOMA8JKSnL9Uk/giphy.gif" 
+              alt="Celebration GIF" 
+              class="congrats-img" 
+            />
+            <h5 class="modal-title" id="congratulationModalLabel">ðŸŽ‰ Congratulations! ðŸŽ‰</h5>
+            <p>You've successfully completed this lesson!</p>
+            
+            <!-- Overall Score Display -->
+            <div class="overall-score-container">
+              <h4>Overall Score</h4>
+              <p id="overallScore" class="overall-score">0%</p>
+            </div>
+          </div>
+          <div class="modal-footer border-0 justify-content-center">
+            <button type="button" class="btn btn-primary continue-to-next-lesson">
+              <i class="fas fa-check"></i> Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Accessibility Announcements -->
+    <div aria-live="polite" aria-atomic="true" class="sr-only" id="announcements"></div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Enhanced Records Script -->
+    <script src="records.js"></script>
+
+    <!-- Additional Enhancement Scripts -->
+    <script>
+      // Enhanced Touch Support
+      document.addEventListener('DOMContentLoaded', function() {
+        // Add touch feedback for all interactive elements
+        const interactiveElements = document.querySelectorAll('button, .control-btn, .mic-button, .waveform-btn');
+        
+        interactiveElements.forEach(element => {
+          // Add touch start effect
+          element.addEventListener('touchstart', function(e) {
+            this.style.transform = 'scale(0.95)';
+            this.style.transition = 'transform 0.1s ease';
+          }, { passive: true });
+          
+          // Add touch end effect
+          element.addEventListener('touchend', function(e) {
+            setTimeout(() => {
+              this.style.transform = 'scale(1)';
+            }, 100);
+          }, { passive: true });
+          
+          // Add touch cancel effect
+          element.addEventListener('touchcancel', function(e) {
+            this.style.transform = 'scale(1)';
+          }, { passive: true });
+        });
+
+        // Enhanced Accessibility
+        const micButton = document.getElementById('micButton');
+        const recordingIndicator = document.getElementById('recordingIndicator');
+        const announcements = document.getElementById('announcements');
+
+        // Announce recording state changes
+        if (micButton && announcements) {
+          const observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+              if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+                const isRecording = micButton.classList.contains('recording');
+                if (isRecording) {
+                  announcements.textContent = 'Recording started. Speak now.';
+                } else {
+                  announcements.textContent = 'Recording stopped. Processing audio.';
+                }
+              }
+            });
+          });
+          
+          observer.observe(micButton, { attributes: true });
+        }
+
+        // Keyboard Navigation Enhancement
+        document.addEventListener('keydown', function(e) {
+          // Space bar to start/stop recording
+          if (e.code === 'Space' && e.target === document.body) {
+            e.preventDefault();
+            if (micButton && !micButton.disabled) {
+              micButton.click();
+            }
+          }
+          
+          // Enter to continue/retry
+          if (e.code === 'Enter' || e.code === 'NumpadEnter') {
+            const activeDialog = document.querySelector('.dialog-container.active');
+            if (activeDialog) {
+              const nextBtn = document.getElementById('nextButton');
+              const retryBtn = document.getElementById('retryButton');
+              if (nextBtn && nextBtn.style.display !== 'none') {
+                nextBtn.click();
+              } else if (retryBtn && retryBtn.style.display !== 'none') {
+                retryBtn.click();
+              }
+            }
+          }
+          
+          // Escape to close dialog
+          if (e.code === 'Escape') {
+            const activeDialog = document.querySelector('.dialog-container.active');
+            if (activeDialog) {
+              const closeBtn = document.querySelector('.close-btn');
+              if (closeBtn) closeBtn.click();
+            }
+          }
+        });
+
+        // Enhanced Error Handling
+        window.addEventListener('error', function(e) {
+          console.error('Global error caught:', e.error);
+          
+          // Show user-friendly error message
+          const errorDiv = document.createElement('div');
+          errorDiv.className = 'alert alert-danger alert-dismissible fade show position-fixed';
+          errorDiv.style.top = '20px';
+          errorDiv.style.right = '20px';
+          errorDiv.style.zIndex = '9999';
+          errorDiv.style.maxWidth = '300px';
+          errorDiv.innerHTML = `
+            <strong>Oops!</strong> Something went wrong. Please refresh the page and try again.
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+          `;
+          
+          document.body.appendChild(errorDiv);
+          
+          // Auto remove after 5 seconds
+          setTimeout(() => {
+            if (errorDiv.parentNode) {
+              errorDiv.parentNode.removeChild(errorDiv);
+            }
+          }, 5000);
+        });
+
+        // Enhanced Performance Monitoring (Development Mode)
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+          const performanceMonitor = document.getElementById('performance-monitor');
+          const fpsCounter = document.getElementById('fps-counter');
+          const memoryCounter = document.getElementById('memory-usage');
+          
+          if (performanceMonitor && fpsCounter && memoryCounter) {
+            performanceMonitor.style.display = 'block';
+            performanceMonitor.style.position = 'fixed';
+            performanceMonitor.style.top = '10px';
+            performanceMonitor.style.left = '10px';
+            performanceMonitor.style.background = 'rgba(0,0,0,0.8)';
+            performanceMonitor.style.color = 'white';
+            performanceMonitor.style.padding = '10px';
+            performanceMonitor.style.borderRadius = '5px';
+            performanceMonitor.style.fontSize = '12px';
+            performanceMonitor.style.zIndex = '10000';
+            
+            // Update performance stats
+            setInterval(() => {
+              if (window.WaveformPerformance) {
+                fpsCounter.textContent = `FPS: ${window.WaveformPerformance.lastFPS || 0}`;
+              }
+              
+              if (performance.memory) {
+                const memory = Math.round(performance.memory.usedJSHeapSize / 1024 / 1024);
+                memoryCounter.textContent = `Memory: ${memory}MB`;
+              }
+            }, 1000);
+          }
+        }
+
+        console.log('Enhanced HTML features initialized successfully! ðŸš€');
+      });
+
+      // Service Worker Registration (for offline support)
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js')
+            .then(function(registration) {
+              console.log('ServiceWorker registration successful');
+            })
+            .catch(function(err) {
+              console.log('ServiceWorker registration failed');
+            });
+        });
+      }
+    </script>
+  </body>
+</html>
